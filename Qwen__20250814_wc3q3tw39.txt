@@ -1,0 +1,17 @@
+secure-login/
+├── assets/
+│   ├── css/
+│   │   └── style.css
+│   └── js/
+│       └── main.js
+├── includes/
+│   ├── config.php
+│   ├── functions.php
+│   ├── auth_functions.php
+│   └── AJAX/
+├── api/
+│   ├── login.php
+│   └── logout_all.php
+├── .htaccess
+├── index.php
+└── login.html
